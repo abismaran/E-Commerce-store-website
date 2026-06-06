@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Shophub</h2>
+            <input type="text" id="search" placeholder="search productas...">
+            <div class="cart">
+                <img src="imagge/ai-generative-e-commerce-concept-shopping-cart-with-boxes-on-a-wooden-table-photo.jpg" alt="" width="50px" height="50px"> cart: <span id="cart-count">0</span>
+                
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+       <h1>Modern E-commerce store</h1>
+       <p>Best Products at Best Prices</p>
+    </section>
+    <section class="products" id="product-list">
+        <div class="product">
+            <img src="imagge/download.webp" alt="" width="80px" >
+            <h3>Smart watch</h3>
+            <p>$99</p>
+            <button onclick="addToCart()">Add to cart</button>
+        </div>
+        <div class="product">
+            <img src="imagge/download (1).webp" alt="" width="80px">
+            <h3>Gaming Mouse</h3>
+            <p>$39</p>
+            <button onclick="addToCart()">Add to cart</button>
+        </div>
+        <div class="product">
+            <img src="imagge/OIP.webp" alt="" width="80px">
+            <h3>Headphone</h3>
+            <p>$59</p>
+            <button onclick="addToCart()">Add to cart</button>
+        </div>
+        <div class="product">
+            <img src="imagge/download (2).webp" alt="" width="80px">
+            <h3>Laptop Bag</h3>
+            <p>$49</p>
+            <button onclick="addToCart()">Add to cart</button>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
